@@ -1,15 +1,15 @@
 # LEGO Dataset Analysis
 
-Exploratory data analysis of a LEGO sets dataset using Python, Pandas, and Matplotlib — completed as part of the 100 Days of Code (Python) course.
+Exploratory data analysis of a LEGO sets dataset using Python, Pandas and Matplotlib, completed as part of the 100 Days of Code course.
 
 ## What this covers
-- Loaded and merged [mention: sets/themes/colors — however many CSV files you joined] using Pandas
-- Cleaned and analyzed data on [e.g. number of sets released per year, average pieces per set, LEGO's most-produced themes]
+- Merged LEGO sets and themes data using Pandas
+- Analyzed sets and themes per year, and average parts per set
 - Visualized trends using Matplotlib
 
 ## Key findings
-- [Fill in: e.g. "Average LEGO set size has grown roughly X% since the 1950s"]
-- [Fill in: e.g. "Star Wars is the most-produced theme with X sets"]
+- Average parts per set rose from about 12 in 1954 to 222 in 2017
+- Star Wars has the most sets of any theme ID (753)
 
 ## Tools used
 - Python, Pandas, Matplotlib
